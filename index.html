@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow - Modern Productivity App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="bg-white">
+    <!-- Navigation Bar -->
+    <nav class="fixed w-full bg-white shadow-sm z-50">
+      <div class="container mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+          <div class="text-4xl font-bold gradient-text">TaskFlow</div>
+          <div class="hidden md:flex space-x-8">
+            <a
+              href="#features"
+              class="text-pink-600 text-2xl font-bold hover:text-pink-800 transition "
+              >Features</a
+            >
+            <a
+              href="#how-it-works"
+              class="text-pink-600 text-2xl font-bold hover:text-pink-800 transition "
+              >How It Works</a
+            >
+            <a
+              href="#pricing"
+              class="text-pink-600 text-2xl font-bold hover:text-pink-800 transition "
+              >Pricing</a
+            >
+            <a
+              href="#testimonials"
+              class="text-pink-600 text-2xl font-bold hover:text-pink-800 transition "
+              >Testimonials</a
+            >
+          </div>
+          <button
+            class="bg-gradient-to-r from-pink-100 to-pink-800 text-white px-6 py-2 rounded-lg hover:bg-gradient-to-l from-pink-300 to-pink-800  transition"
+          >
+            Get Started
+          </button>
+          <button id="menuBtn" class="md:hidden bg-gray-100 text-black-500 hover:text-black-500">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="mobileMenu" class="hidden md:hidden mt-8 space-y-8 font-bold">
+                <a href="index.html" class="block text-pink-600 hover:text-pink-800 transition-co lors">Features</a>
+                <a href="About.html" class="block text-pink-600 hover:text-pink-800 transition-colors">How It Works</a>
+                <a href="#projects" class="block text-pink-600 hover:text-pink-800 transition-colors">Pricing</a>
+                <a href="#skills" class="block text-pink-600 hover:text-pink-800 transition-colors">Testimonials</a>
+            </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Section 1: Hero Section -->
+    <section
+      class=" hero pt-32 pb-20 bg-gradient-to-br from-pink-50 to-pink-50 bg-pattern"
+    >
+      <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="animate-fadeInUp">
+            <h1
+              class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight"
+            >
+              Organize Your Life With
+              <span class="gradient-text">TaskFlow</span>
+            </h1>
+            <p class="text-xl text-gray-600 mb-8">
+              The ultimate productivity app that helps you manage tasks,
+              collaborate with teams, and achieve more every day.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <button
+                class="bg-gradient-to-r text-pink-800 hover:text-pink-600  px-8 py-4 rounded-lg font-semibold hover:shadow-xl transition transform hover:scale-105"
+              >
+                Start Free Trial
+              </button>
+              <button
+                class="border-2 border-pink-600 hover:border-pink-800 px-8 py-4 rounded-lg font-semibold hover:bg-gradient-to-l from-pink-100 to-pink-800 transition"
+              >
+                Watch Demo
+              </button>
+            </div>
+            <div class="mt-8 flex items-center gap-6">
+              <div class="flex -space-x-2">
+                <div
+                  class="w-10 h-10 rounded-full  border-2 border-white"
+                >
+            <img class="w-10 h-10 rounded-full" src="image/user1.png" alt=""></div>
+                <div
+                  class="w-10 h-10 rounded-full  border-2 border-white"
+                ><img class="w-10 h-10 rounded-full" src="image/user3.png" alt=""></div>
+                <div
+                  class="w-10 h-10 rounded-full  border-2 border-white"
+                ><img class="w-10 h-10 rounded-full" src="image/user5.jpg" alt=""></div>
+              </div>
+              <p class="text-sm text-gray-600">
+                <span class="font-bold">10,000+</span> happy users
+              </p>
+            </div>
+          </div>
+          <div class="relative">
+            <!-- REPLACE WITH YOUR IMAGE -->
+            <div
+              class="rounded-2xl shadow-2xl p-0 h-100 flex items-center justify-center"
+            >
+              <div class=" text-center">
+                
+              <img class="w-100 h-100 rounded-2xl" src="image/banner-bg.jpg" alt="">
+            </div>
+            <!-- Floating elements -->
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Features Section -->
+    <section id="features" class="py-20 bg-gradient-to-br from-pink-50 to-pink-20">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold text-gray-900 mb-4">
+            Powerful Features
+          </h2>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            Everything you need to boost your productivity and stay organized
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Feature 1 -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+            <div
+              class="  rounded-xl flex items-center justify-center mb-6"
+            >
+              <img class=" feature-img rounded-xl " src="image/lighning.png" alt="">
+            </div>
+            <h3 class="text-2xl font-bold mb-4">Lightning Fast</h3>
+            <p class="text-gray-600">
+              Create and manage tasks in seconds with our intuitive interface
+              and keyboard shortcuts.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+            <div
+              class="rounded-xl flex items-center justify-center mb-6"
+            >
+              <img class="feature-img rounded-xl " src="image/Cloud Sync.jpg" alt="">
+            </div>
+            <h3 class="text-2xl font-bold mb-4">Cloud Sync</h3>
+            <p class="text-gray-600">
+              Access your tasks from anywhere. Seamlessly sync across all your
+              devices in real-time.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+            <div
+              class=" rounded-xl flex items-center justify-center mb-6"
+            >
+              <img class="feature-img rounded-xl " src="image/Team Collaboration.png" alt="">
+            </div>
+            <h3 class="text-2xl font-bold mb-4">Team Collaboration</h3>
+            <p class="text-gray-600">
+              Work together with your team, share tasks, and track progress in
+              real-time.
+            </p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+            <div
+              class=" rounded-xl flex items-center justify-center mb-6"
+            >
+              <img class=" feature-img rounded-xl " src="image/banner.jpg" alt="">
+            </div>
+            <h3 class="text-2xl font-bold mb-4">Analytics</h3>
+            <p class="text-gray-600">
+              Track your productivity with detailed insights and beautiful
+              visualizations.
+            </p>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+            <div
+              class=" rounded-xl flex items-center justify-center mb-6"
+            >
+              <img class=" feature-img rounded-xl " src="image/Smart Reminders.jpg" alt="">
+            </div>
+            <h3 class="text-2xl font-bold mb-4">Smart Reminders</h3>
+            <p class="text-gray-600">
+              Never miss a deadline with intelligent reminders and
+              notifications.
+            </p>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+            <div
+              class=" rounded-xl flex items-center justify-center mb-0"
+            >
+              <img class=" feature-img rounded-xl " src="image/Customizable.jpg" alt="">
+            </div>
+            <h3 class="text-2xl font-bold mb-4">Customizable</h3>
+            <p class="text-gray-600">
+              Personalize your workspace with themes, layouts, and custom
+              workflows.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: How It Works -->
+    <section id="how-it-works" class="py-20 bg-gradient-to-br from-pink-50 to-pink-80">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold text-gray-900 mb-4">How It Works</h2>
+          <p class="text-xl text-gray-600">Get started in 3 simple steps</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+          <div class="order-2 md:order-1">
+            <!-- REPLACE WITH YOUR IMAGE -->
+            <div
+              class=" rounded-2xl shadow-xl   flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <div class="text-6xl mb-0  rounded-2xl">
+                    <img class="rounded-2xl" src="image/Create Your Account.png" alt="">
+                </div>
+                
+              </div>
+            </div>
+          </div>
+          <div class="order-1 md:order-2">
+            <div
+              class="inline-block bg-purple-100 text-purple-600 px-4 py-2 rounded-full font-semibold mb-4"
+            >
+              Step 1
+            </div>
+            <h3 class="text-3xl font-bold mb-4">Create Your Account</h3>
+            <p class="text-gray-600 text-lg mb-6">
+              Sign up in seconds with your email or Google account. No credit
+              card required for the free trial.
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3">
+                <div
+                  class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white text-sm"
+                >
+                  ✓
+                </div>
+                <span>Quick 30-second signup</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <div
+                  class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white text-sm"
+                >
+                  ✓
+                </div>
+                <span>No credit card needed</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <div
+                  class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white text-sm"
+                >
+                  ✓
+                </div>
+                <span>Instant access</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+          <div>
+            <div
+              class="inline-block bg-pink-100 text-pink-600 px-4 py-2 rounded-full font-semibold mb-4"
+            >
+              Step 2
+            </div>
+            <h3 class="text-3xl font-bold mb-4">Set Up Your Workspace</h3>
+            <p class="text-gray-600 text-lg mb-6">
+              Customize your dashboard, create projects, and invite team members
+              to collaborate.
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3">
+                <div
+                  class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white text-sm"
+                >
+                  ✓
+                </div>
+                <span>Drag-and-drop interface</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <div
+                  class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white text-sm"
+                >
+                  ✓
+                </div>
+                <span>Pre-built templates</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <div
+                  class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white text-sm"
+                >
+                  ✓
+                </div>
+                <span>Team collaboration tools</span>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <!-- REPLACE WITH YOUR IMAGE -->
+            <div
+              class=" shadow-xl  h-80 flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <div class="text-6xl mb-0 rounded-2xl">
+                    <img class="rounded-2xl" src="image/Set Up Your Workspace.png" alt="">
+                </div>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="order-2 md:order-1">
+            <!-- REPLACE WITH YOUR IMAGE -->
+            <div
+              class="rounded-2xl shadow-xl h-80 flex items-center justify-center"
+            >
+              <div class="text-white text-center">
+                <div class="text-6xl mb-0">
+                    <img class="rounded-2xl" src="image/Start Being Productive.png" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="order-1 md:order-2">
+            <div
+              class="inline-block bg-green-100 text-green-600 px-4 py-2 rounded-full font-semibold mb-4"
+            >
+              Step 3
+            </div>
+            <h3 class="text-3xl font-bold mb-4">Start Being Productive</h3>
+            <p class="text-gray-600 text-lg mb-6">
+              Create tasks, set deadlines, and watch your productivity soar with
+              our smart features.
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3">
+                <div
+                  class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white text-sm"
+                >
+                  ✓
+                </div>
+                <span>AI-powered suggestions</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <div
+                  class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white text-sm"
+                >
+                  ✓
+                </div>
+                <span>Progress tracking</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <div
+                  class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white text-sm"
+                >
+                  ✓
+                </div>
+                <span>Real-time updates</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Stats Section -->
+    <section class="py-20 bg-gradient-to-r from-pink-300 to-pink-800">
+      <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-4 gap-8 text-center text-white">
+          <div>
+            <div class="text-5xl font-bold mb-2">10K+</div>
+            <div class="text-purple-200">Active Users</div>
+          </div>
+          <div>
+            <div class="text-5xl font-bold mb-2">50M+</div>
+            <div class="text-purple-200">Tasks Completed</div>
+          </div>
+          <div>
+            <div class="text-5xl font-bold mb-2">99.9%</div>
+            <div class="text-purple-200">Uptime</div>
+          </div>
+          <div>
+            <div class="text-5xl font-bold mb-2">4.9/5</div>
+            <div class="text-purple-200">User Rating</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Testimonials -->
+    <section id="testimonials" class="py-20">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold text-gray-900 mb-4">
+            What Our Users Say
+          </h2>
+          <p class="text-xl text-gray-600">
+            Trusted by thousands of professionals worldwide
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Testimonial 1 -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-12 h-12  rounded-full mr-4"
+              >
+              <img src="image/user1.png" alt="">
+            </div>
+              <div>
+                <div class="font-bold">Sarah Johnson</div>
+                <div class="text-sm text-gray-600">Product Manager</div>
+              </div>
+            </div>
+            <div class="text-yellow-400 mb-4">★★★★★</div>
+            <p class="text-gray-600">
+              "TaskFlow has completely transformed how I manage my projects.
+              It's intuitive, powerful, and beautiful!"
+            </p>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-12 h-12  rounded-full mr-4"
+              >
+            <img src="image/user3.png" alt=""></div>
+              <div>
+                <div class="font-bold">Michael Chen</div>
+                <div class="text-sm text-gray-600">Freelance Designer</div>
+              </div>
+            </div>
+            <div class="text-yellow-400 mb-4">★★★★★</div>
+            <p class="text-gray-600">
+              "The best productivity app I've ever used. The team collaboration
+              features are game-changing!"
+            </p>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-12 h-12  rounded-full mr-4"
+              >
+            <img class=" h-12" src="image/user5.jpg" alt=""></div>
+              <div>
+                <div class="font-bold">Emily Rodriguez</div>
+                <div class="text-sm text-gray-600">Startup Founder</div>
+              </div>
+            </div>
+            <div class="text-yellow-400 mb-4">★★★★★</div>
+            <p class="text-gray-600">
+              "Our team's productivity increased by 40% after switching to
+              TaskFlow. Highly recommended!"
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Pricing -->
+    <section id="pricing" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold text-gray-900 mb-4">
+            Simple, Transparent Pricing
+          </h2>
+          <p class="text-xl text-gray-600">
+            Choose the perfect plan for your needs
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <!-- Free Plan -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg">
+            <h3 class="text-2xl font-bold mb-2">Free</h3>
+            <div class="text-4xl font-bold mb-6">
+              $0<span class="text-lg text-gray-600">/month</span>
+            </div>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-center gap-3">
+                <span class="text-green-500">✓</span>
+                <span>Up to 10 tasks</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-green-500">✓</span>
+                <span>Basic features</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-green-500">✓</span>
+                <span>Mobile app</span>
+              </li>
+            </ul>
+            <button
+              class="w-full border-2 border-pink-800 text-pink-800 py-3 rounded-lg font-semibold hover:bg-purple-50 transition"
+            >
+              Get Started
+            </button>
+          </div>
+
+          <!-- Pro Plan (Popular) -->
+          <div
+            class="bg-gradient-to-br from-pink-300 to-pink-800 p-8 rounded-2xl shadow-xl transform scale-105"
+          >
+            <div
+              class="bg-yellow-400 text-yellow-900 px-3 py-1 rounded-full inline-block text-sm font-semibold mb-4"
+            >
+              Most Popular
+            </div>
+            <h3 class="text-2xl font-bold mb-2 text-white">Pro</h3>
+            <div class="text-4xl font-bold mb-6 text-white">
+              $12<span class="text-lg">/month</span>
+            </div>
+            <ul class="space-y-4 mb-8 text-white">
+              <li class="flex items-center gap-3">
+                <span>✓</span>
+                <span>Unlimited tasks</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span>✓</span>
+                <span>All features</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span>✓</span>
+                <span>Priority support</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span>✓</span>
+                <span>Advanced analytics</span>
+              </li>
+            </ul>
+            <button
+              class="w-full bg-white text-pink-800 py-3 rounded-lg font-semibold hover:bg-gray-100 transition"
+            >
+              Start Free Trial
+            </button>
+          </div>
+
+          <!-- Team Plan -->
+          <div class="bg-white p-8 rounded-2xl shadow-lg">
+            <h3 class="text-2xl font-bold mb-2">Team</h3>
+            <div class="text-4xl font-bold mb-6">
+              $29<span class="text-lg text-gray-600">/month</span>
+            </div>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-center gap-3">
+                <span class="text-green-500">✓</span>
+                <span>Everything in Pro</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-green-500">✓</span>
+                <span>Up to 10 users</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-green-500">✓</span>
+                <span>Team collaboration</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-green-500">✓</span>
+                <span>Admin dashboard</span>
+              </li>
+            </ul>
+            <button
+              class="w-full border-2 border-pink-800 text-pink-800 py-3 rounded-lg font-semibold hover:bg-purple-50 transition"
+            >
+              Contact Sales
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: CTA Section -->
+    <section
+      class="py-20 bg-gradient-to-br from-pink-600 via-pink-300 to-pink-800"
+    >
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+          Ready to Boost Your Productivity?
+        </h2>
+        <p class="text-xl text-white text-opacity-90 mb-8 max-w-2xl mx-auto">
+          Join thousands of professionals who are already using TaskFlow to
+          achieve more every day.
+        </p>
+        <button
+          class="bg-white text-pink-600 px-10 py-4 rounded-lg font-bold text-lg hover:shadow-2xl transition transform hover:scale-105"
+        >
+          Start Your Free 14-Day Trial
+        </button>
+        <p class="text-white text-opacity-75 mt-4">
+          No credit card required • Cancel anytime
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 8: Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-4 gap-8 mb-8">
+          <div>
+            <div class="text-2xl font-bold mb-4 gradient-text text-center ">TaskFlow</div>
+            <p class="text-gray-400 text-center">
+              Making productivity simple and beautiful.
+            </p>
+          </div>
+          <div class="text-center justify-center ">
+            <h4 class="font-bold mb-4">Product</h4>
+            <ul class="space-y-2 text-gray-400">
+              <li>
+                <a href="#" class="hover:text-white transition">Features</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Pricing</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Integrations</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Changelog</a>
+              </li>
+            </ul>
+          </div>
+          <div class="text-center justify-center ">
+            <h4 class="font-bold mb-4">Company</h4>
+            <ul class="space-y-2 text-gray-400">
+              <li><a href="#" class="hover:text-white transition">About</a></li>
+              <li><a href="#" class="hover:text-white transition">Blog</a></li>
+              <li>
+                <a href="#" class="hover:text-white transition">Careers</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="text-center justify-center ">
+            <h4 class="font-bold mb-4">Legal</h4>
+            <ul class="space-y-2 text-gray-400">
+              <li>
+                <a href="#" class="hover:text-white transition">Privacy</a>
+              </li>
+              <li><a href="#" class="hover:text-white transition">Terms</a></li>
+              <li>
+                <a href="#" class="hover:text-white transition">Security</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-center">
+          <p>&copy; 2024 TaskFlow. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    // Mobile menu toggle
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Close mobile menu when clicking on a link
+      const mobileLinks = mobileMenu.querySelectorAll("a");
+      mobileLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+        });
+      });
+    </script>
+  </body>
+</html>
